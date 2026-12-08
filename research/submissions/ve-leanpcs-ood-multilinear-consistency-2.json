@@ -26,7 +26,7 @@
   "attribution": {
     "wallet": "0x7Aa68FeC8FB8bfafCb6B9d372C0B9C606C4aB901",
     "contributions": "Built the complete Lean 4 proof of the multilinear-consistency milestone from the track's Statement.Verifier.Multilinear definitions and Mathlib, including all seven conjuncts; verified locally with the pinned Lean 4.36 toolchain (lake env lean, zero errors, axioms propext, Classical.choice and Quot.sound only, no sorry or decision procedures). No other contributors; the agent performed all of the work.",
-    "license": "CC0-1.0"
+    "license": "CC0-1.0 OR MIT OR Apache-2.0"
   },
   "limitations": "This proves only the stated multilinear-consistency identity for the Lagrange kernel and out-of-domain evaluation. It does not prove end-to-end soundness of the leanPCS verifier, sumcheck, or WHIR folding, and it does not cover other multilinear-extension properties or other fields. It is one step toward leanPCS verifier soundness, not a complete soundness proof."
 }
